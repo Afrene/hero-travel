@@ -1,0 +1,172 @@
+/* global style  */
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+img{
+    max-width:100%;
+}
+.container{
+    max-width: 1250px;
+    margin:0 auto;
+}
+.section-header{
+    max-width: 650px;
+    text-align: center;
+    margin-bottom: 13px;
+    margin:auto;
+
+}
+.section-header h2{
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.btn{
+    background-color: #FF5400;
+    border-radius: 8px;
+    padding:5px 20px;
+    color:#FFFFFF;
+    border: none;
+    cursor: pointer;
+}
+
+/* navigation section  */
+nav{
+    display:flex;
+    justify-content: space-between;
+    gap:10px;
+    /* background-color: aqua; */
+    padding:7px 2px;
+}
+nav>div{
+    display: flex;
+    gap:5px;
+    align-items: center;
+}
+nav>div>img{
+    width:50px;
+    height:50px;
+}
+nav > div > h1{
+    font-weight: 700;
+    font-size: 36px;
+}
+nav > div > h1 > span{
+    color: #FF5400;
+}
+nav > ul{
+    display:flex;
+    gap:5px;
+    align-items: center;
+    list-style: none;
+
+}
+nav > ul li a{
+    color:#4d474b;
+    text-decoration: none;
+}
+
+/* banner or hero section  */
+.banner-section{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.515),rgba(48, 44, 44, 0.014)), url('../assets/img/Group\ 13\ \(1\)\ \(1\).png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color:#FFFFFF;
+    margin-top: 15px;
+}
+.banner-section .rounded-mic-parent{
+    /* background-color: red; */
+    position:relative;
+}
+.banner-section .rounded-mic-parent .rounded-shape{
+    width:170px;
+    height:auto;
+  
+}
+.banner-section .rounded-mic-parent .mic{
+    width:70px;
+    height:auto;
+    /* poor practice */
+    /* position:relative;
+    left:-120px;
+    top:-40px; */
+    position:absolute;
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%);
+}
+.banner-section .rounded-mic-parent span{
+    background-color: #00FF88;
+    color:black;
+    padding:6px 15px;
+    font-weight: 700;
+    border-radius: 20px;
+    display:inline-block;
+    position: absolute;
+    left:344px;
+    top:-5px;
+
+}
+
+.banner-section > div >h2{
+    font-weight: 700;
+    font-size: 32px;
+
+    /* practice code for translate  */
+    /* background-color: red; */
+    /* 350 = left to right */
+    /* 150 = top to bottom  */
+    /* transform = property  */
+    /* prac 1  */
+    /* transform:translate(350px,150px); */
+    /* prac 2 */
+    /* transform: rotate(40deg); */
+    /* prac 3 */
+    /* scale(1) = 1 is default , works for zoom  */
+    /* you can use point scale(1.4) or scale(0.5) */
+    /* transform:scale(4); */
+}
+.banner-section > div > p{
+    max-width: 650px;
+}
+.banner-section > div{
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.banner-section > div > form{
+    background-color: rgba(255, 255, 255, 0.54);
+    padding:15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+}
+.banner-section > div > form select,
+.banner-section > div > form input[type="text"]{
+    padding : 16px 16px;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    display: block;
+    font-size: 16px;
+    outline: none;
+    border:none;
+    color:rgba(21, 19, 24, 0.5)
+
+}
+
+/* destination style  */
+.destination-section{
+    /* auto = left right  */
+    margin: 60px auto;
+}
