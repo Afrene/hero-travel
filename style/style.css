@@ -68,6 +68,9 @@ nav > ul{
     list-style: none;
 
 }
+nav .hamburger-icon{
+    display: none;
+}
 nav > ul li a{
     color:#4d474b;
     text-decoration: none;
@@ -252,4 +255,50 @@ nav > ul li a{
 }
 .deal-section .deal .card .price{
     color:#FF5400
+}
+
+/* responsive design  */
+@media screen and (max-width:1250px){
+    /* max width below 1250px  */
+    .container{
+    max-width: 92%;
+    margin:0 auto;
+    }
+
+}
+
+@media screen and (max-width:768px){
+    /* header section  */
+    nav .hamburger-icon{
+        display:block;
+    }
+    nav ul{
+        display: none;
+
+    }
+    /* banner section  */
+    .banner-section > div > form{
+        flex-direction: column;
+    }
+    .banner-section .rounded-mic-parent span{
+        left:314px;
+    }
+    /* destination  */
+    .destination div{
+        grid-column: span 6 !important;
+    }
+}
+@media screen and (max-width:550px){
+     .banner-section .rounded-mic-parent span{
+        left:280px;
+    }
+    /* destination  */
+    .destination div{
+        grid-column: span 12 !important;
+    }
+}
+@media screen and (max-width:400px){
+     .banner-section .rounded-mic-parent span{
+        left:210px;
+    }
 }
