@@ -30,10 +30,11 @@ img{
 .btn{
     background-color: #FF5400;
     border-radius: 8px;
-    padding:5px 20px;
+    padding:12px 20px;
     color:#FFFFFF;
     border: none;
     cursor: pointer;
+    display: block;
 }
 
 /* navigation section  */
@@ -215,4 +216,40 @@ nav > ul li a{
 .destination img{
     width:100%;
     height:100%;
+}
+
+/* deal section  */
+.deal-section{
+    margin:50px auto;
+}
+.deal-section .deal{
+  background-image:linear-gradient(rgba(0, 0, 0, 0.517),rgba(0, 0, 0, 0.323)), url(../assets/img/deal-2.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 65px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  display: flex;
+  
+
+}
+.deal-section .deal:nth-child(even){
+    justify-content: end;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.517),rgba(0, 0, 0, 0.323)), url(../assets/img/deal-1.png);
+}
+.deal-section .deal .card{
+    padding:15px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.563);
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+}
+.deal-section .deal .card .btn{
+    width: fit-content;
+}
+.deal-section .deal .card .price{
+    color:#FF5400
 }
